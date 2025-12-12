@@ -1,0 +1,452 @@
+#write a function that returns string 
+# def greet(name):
+#     return f"hello, {name}"
+
+# user_name = input("whats your name?")
+# message = greet(user_name)
+# print(message)
+
+#doing additions
+# def adding_numbers(a,b):
+#     return a + b
+# user_number_1 = int(input("what is your first number? "))
+# user_number_2 = int(input("what is your second number?"))
+
+# addition = adding_numbers(user_number_1, user_number_2)
+# print(addition)
+
+#Fahrenheit_to_celcius
+
+# def fahrenheit_to_celcius(f): #this is the function to do the calculation
+#     calc = (f-32) * (5/9) #calc with the f input, f is the place holder
+#     return calc  #returns the value from the calc from the function
+
+# getting_fahrenheit = float(input("what is the fahrenheit ?")) #asking for user input
+# calculation = fahrenheit_to_celcius(getting_fahrenheit)  #calling the function for action after we got the input
+# print(calculation) #we then print the output.
+
+# print(fahrenheit_to_celcius(32))
+# print(fahrenheit_to_celcius(212))
+# print(fahrenheit_to_celcius(68))
+
+# def is_positive(n):
+#     if n > 0:
+#         return True
+#     else:
+#         return False
+    
+# number = float(input("Is your number greater than 0? Let's test it! >>"))
+# calculation = is_positive(number)
+# print(calculation)
+# print(is_positive(5))    # expect True
+# print(is_positive(0))    # expect False
+# print(is_positive(-3))   # expect False
+
+
+
+# def bigger_of_two(a, b):
+#     #return the bigger number
+#     if a > b:
+#         return a
+#     else:
+#         return b
+
+# number1 = float(input("What is your first number? >"))
+# number2 = float(input("What is your second number? >"))
+
+# calc = bigger_of_two(number1, number2)
+# print(f"The bigger number is {calc}")
+# print(bigger_of_two(10, 3))   # 10
+# print(bigger_of_two(-1, -5))  # -1
+# print(bigger_of_two(7, 7))    # 7
+
+
+
+# def count_positive(numbers):
+#     while True:
+#         return
+
+# number_1 = float(input("What is your first number ? >"))
+# number_2 = float(input("What is your second number ? >"))
+# number_3 = float(input("What is your third number? >"))
+
+# numbers = [(number_1), (number_2), (number_3)]
+# print(f"list is {numbers}")
+# print(f"first number : {numbers[0]}")
+# print(f"last number: {numbers[-1]}")
+
+# total = sum(numbers)
+
+# print(f"totals : {total}")
+
+# def count_positive(numbers):
+#     count = 0
+#     for n in numbers:
+#         if n >0:
+#             count += 1
+#     return count
+    
+# num1 = float(input("first number: "))
+# num2 = float(input("second number: "))
+# num3 = float(input("third number: "))
+# num4 = float(input("fourth number: "))
+
+# numbers = [num1, num2, num3, num4]
+# calculating_total_positives = count_positive(numbers)
+
+# print(f"This is the whole list of inputted numbers: {numbers}")
+# print(f"This is the count of positive numbers: {calculating_total_positives} !")
+
+
+
+
+#start a running total at 0
+# loop through each number in numbers
+#add each number to running total
+#return running total
+
+
+# def total(numbers):
+#     # numbers is a list of ints or floats
+#     # return the sum using a loop, not sum()
+#     running_total = 0
+#     for n in numbers:
+#         running_total +=n
+#     return running_total
+    
+# num1 = float(input("Enter your first number >"))
+# num2 = float(input("Enter your second number >"))
+# num3 = float(input("Enter your third number >"))
+
+# numbers = [num1, num2, num3]
+
+# calculate_total = total(numbers)
+
+# print(calculate_total)
+# print(total([1, 2, 3]))       # expect 6
+# print(total([10, -5, 2.5]))   # expect 7.5
+# print(total([]))              # expect 0
+
+
+
+#Next problem is getting average numbers
+#Rules: if list is empty, return 0 (so it doesn't crash)
+#Otherwise average = total of all numbers / how many numbers
+
+# def average(numbers):
+#     count = 0
+#     total = 0
+#     for n in numbers:
+#         count += 1
+#         total += n
+#     if count >0:
+#         return total/count
+#     else:
+#         return 0
+
+# num1 = float(input("Enter your first number > "))
+# num2 = float(input("Enter your second number > "))
+# num3 = float(input("Enter your third number > "))
+
+# numbers = [num1, num2, num3]
+
+# computing_average = average(numbers)
+# print(computing_average)
+# print(average([1, 2, 3]))        # expect 2.0
+# print(average([10, -5, 2.5]))    # expect 2.5
+# print(average([]))               # expect 0
+
+
+
+#messed up the last one lets try again: 
+#if list is empty, return None
+#assume first element is max
+#loop through list
+#udpate max when you find a bigger number\
+#retrun final max 
+
+
+# def find_max(numbers):
+#     #numbers needs to be list of ints or floats, easy
+#     #return largest number in list
+#     if len(numbers) == 0:
+#         return None
+    
+#     max_value = numbers[0]
+
+#     for n in numbers:
+#         if n > max_value:
+#             max_value =n
+#     return max_value
+
+# num1 = float(input("Enter your first number > "))
+# num2 = float(input("Enter your second number > "))
+# num3 = float(input("Enter your third number > "))
+
+# numbers_from_user = [num1, num2, num3]
+# calculating_max = find_max(numbers_from_user)
+# print(f"Your max number is > {calculating_max} ")
+
+# print(find_max([1, 2, 3]))          # expect 3
+# print(find_max([10, -5, 2.5]))      # expect 10
+# print(find_max([-10, -3, -50]))     # expect -3
+# print(find_max([]))                 # expect None
+
+
+
+
+# #New problem, filtering above
+# def filter_above(numbers, threshold):
+#     result = []
+#     for n in numbers:
+#         if n > threshold:
+#             result.append(n)
+#     return result  
+
+# print(filter_above([1, 5, 10, -3], 3))    # expect [5, 10]
+# print(filter_above([0, 1, 2], 10))        # expect []
+# print(filter_above([], 5))                # expect []
+
+
+#Filtering below or equal problem
+
+# def filter_below_or_equal(numbers, threshold):
+#     result = []
+#     for n in numbers:
+#         if n <= threshold:
+#             result.append(n)
+#     return result
+        
+# print(filter_below_or_equal([1, 5, 10, -3], 3))   # expect [1, -3]
+# print(filter_below_or_equal([0, 1, 2], 10))       # expect [0, 1, 2]
+# print(filter_below_or_equal([], 5))               # expect []
+
+
+
+
+# #Summarizing stats problem
+# def summarize(numbers):
+#     # handle empty list first
+#     if len(numbers) == 0:
+#         return {
+#             "count": 0,
+#             "total": 0,
+#             "average": 0,
+#             "max": None
+#         }
+
+#     # non-empty case
+#     count = 0
+#     total = 0
+#     max_value = numbers[0]
+
+#     for n in numbers:
+#         count += 1
+#         total += n
+#         if n > max_value:
+#             max_value = n
+
+#     average = total / count
+
+#     return {
+#         "count": count,
+#         "total": total,
+#         "average": average,
+#         "max": max_value
+#     }
+
+        
+
+
+            
+# print(summarize([1, 2, 3]))         # count 3, total 6, average 2, max 3
+# print(summarize([10, -5, 2.5]))     # count 3, total 7.5, average 2.5, max 10
+# print(summarize([]))                # count 0, total 0, average 0, max Non
+#                                     # count 0, total 0, average 0, max None
+
+
+
+
+#another problem
+
+# def sum_above(numbers, threshold):
+#     total = 0
+#     for n in numbers:
+#         if n > threshold:
+#             total += n
+#     return total
+
+# print(sum_above([1, 5, 10, -3], 3))   # expect 15  (5 + 10)
+# print(sum_above([0, 1, 2], 10))       # expect 0
+# print(sum_above([], 5))               # expect 0
+
+
+
+
+# def count_in_range(numbers, low, high):
+#     count = 0
+#     for n in numbers:
+#         if n>=low and n <= high:
+#             count +=1
+#     return count
+
+#     # return how many values are between low and high, inclusive
+
+# # Start count = 0.
+# # Loop through numbers.
+# # For each n, if low <= n <= high, bump count.
+# # Return count at the end.
+
+# print(count_in_range([1, 5, 10, -3], 0, 10))    # expect 3  (1, 5, 10)
+# print(count_in_range([0, 1, 2], 0, 1))          # expect 2  (0, 1)
+# print(count_in_range([], 0, 100))               # expect 0
+
+
+
+# def square_in_range(numbers, low, high):
+#     # return a new list containing n*n for each n in numbers
+#     # but only for values where low <= n <= high
+#     result = []
+#     for n in numbers:
+#         if low <= n <= high:
+#             result.append(n*n)
+#     return result 
+
+# #start with result = []
+# # loop through numbers
+# # for each n:
+# #     if low <= n <=, append n*n to result 
+# # at end return result
+
+# print(square_in_range([1, 5, 10, -3], 0, 10))   # expect [1, 25, 100]
+# print(square_in_range([0, 1, 2], 1, 1))         # expect [1]
+# print(square_in_range([], 0, 100))              # expect []
+
+
+
+def my_max(numbers):
+    # numbers: list of ints/floats
+    # return the largest value
+    # if the list is empty, return None
+    if (len(numbers)) == 0:
+            return None
+    max_value = numbers[0]
+    for n in numbers:
+            if n > max_value:
+                max_value = n
+    return max_value 
+
+# print(my_max([1, 2, 3]))          # expect 3
+# print(my_max([10, -5, 2.5]))      # expect 10
+# print(my_max([-10, -3, -50]))     # expect -3
+# print(my_max([]))                 # expect None
+
+
+
+def my_min(numbers):
+    # numbers: list of ints/floats
+    # return the smallest value
+    # if the list is empty, return None
+    if len(numbers) == 0:
+        return None 
+    min_value = numbers[0]
+    for n in numbers:
+        if n < min_value:
+            min_value = n
+    return min_value
+
+# print(my_min([1, 2, 3]))          # expect 1
+# print(my_min([10, -5, 2.5]))      # expect -5
+# print(my_min([-10, -3, -50]))     # expect -50
+# print(my_min([]))                 # expect None
+
+
+def summarize_tuple(numbers):
+    # numbers: list of ints/floats
+    # return (count, total, average, smallest, largest)
+    count = 0
+    total = 0
+    average = 0
+    smallest = None
+    largest = None
+    if len(numbers) == 0:
+         return count, total, average, smallest, largest 
+    
+    for n in numbers:
+         count +=1 
+         total +=n 
+         average = total / count
+         smallest = my_min(numbers)
+         largest = my_max(numbers)
+    return count, total, average, smallest, largest 
+
+# print(summarize_tuple([1, 2, 3]))
+# # expect (3, 6, 2.0, 1, 3)
+# print(summarize_tuple([10, -5, 2.5]))
+# # expect (3, 7.5, 2.5, -5, 10)
+# print(summarize_tuple([]))
+# # expect (0, 0, 0, None, None)
+
+
+
+
+#rules: solit on comma parts = text.split(",")
+#start empty list = nums =[]
+#loop over parts, strip spaces with strip, convert to float and append to the list
+#return nums 
+
+
+
+# def parse_numbers(text):
+#     # text is something like "1, 2.5, -3"
+#     # return a list of floats [1.0, 2.5, -3.0]
+#     nums = []
+#     parts = text.split(",")
+#     if nums == 0:
+#          return None
+#     for part in parts:
+#          cleaned = part.strip()
+#          nums.append(float(cleaned))
+#     return nums 
+
+
+# raw = (input("Enter numbers separated by commas: "))
+# nums = parse_numbers(raw)
+# summary = summarize_tuple(nums)
+
+# count, total, average, smallest, largest = summary
+# print("Count:", count)
+# print("Total:", total)
+# print("Average:", average)
+# print("Smallest:", smallest)
+# print("Largest:", largest)
+
+# print(parse_numbers("1, 2, 3"))          # [1.0, 2.0, 3.0]
+# print(parse_numbers("10, -5, 2.5"))      # [10.0, -5.0, 2.5]
+# print(parse_numbers("   7   "))          # [7.0]
+
+
+
+#Trying out parcing bc idk it
+
+# record = "John Smith, 123 Main St, Seattle, WA 98101"
+
+#splitting into parts using split:
+
+# separating_commas = record.split(",")
+
+
+# record = "John Smith, 123 Main St, Seattle, WA 98101"
+
+# parts = record.split(",")   # step 2
+# # step 3 + 4: clean and assign
+# owner_name = parts[0].strip()
+# street = parts[1].strip()
+# city = parts[2].strip()
+# state_zip = parts[3].strip()
+
+
+# print("Owner:", owner_name)
+# print("Street:", street)
+# print("City:", city)
+# print("State/ZIP:", state_zip)
